@@ -100,13 +100,11 @@ export const portfolioData = {
         "/iphones8.png",
         "/iphones9.png",
         "/iphones10.png",
-        "/iphones11.png",
-        "/iphones12.png",
       ],
     },
     {
       title: "El Mundo del Celular - CRM & AI Chatbot Omnicanal",
-      date: "04/2026 - Actualmente",
+      date: "04/2026 - 08/2026",
       role: "Full stack",
       responsibilities: [
         "Desarrollo de un CRM omnicanal y chatbot inteligente integrado con la API de Meta para la recepción centralizada de mensajes de WhatsApp e Instagram (incluyendo respuestas a historias).",
@@ -170,7 +168,7 @@ export const portfolioData = {
   education: [
     {
       degree: "Licenciatura en Informática - UNPSJB - Puerto Madryn",
-      institution: "Porcentaje de la carrera: 84.85 %",
+      institution: "Porcentaje de la carrera: 93.94 %",
       year: "03/2021 - Cursada finalizada",
       projects: [],
       technologies: null
@@ -213,7 +211,7 @@ export const portfolioData = {
         { logo: KotlinIcon, name: "Kotlin" },
         { logo: JetpackComposeIcon, name: "Jetpack Compose" },
       ],
-      //ver como arreglar esta imagen porque si la pongo se ve como el orto
+      //ver como arreglar esta imagen porque si la pongo se ve mal
       images: [
         //"/padel1.png",
       ],
@@ -231,7 +229,6 @@ export const portfolioData = {
         { logo: PostgreSQLIcon, name: "PostgreSQL" },
         { logo: HTMLIcon, name: "HTML" },
       ],
-      //deberia clonar el proyecto y alta paja, de ultima crear una con antigravity
       images: [
 
       ],
